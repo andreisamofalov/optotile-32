@@ -1,2 +1,1 @@
-# optotile-32
-Hardware-Aware Inference, Outlier-Resilient Tiling &amp; Drift Compensation for 32×32 Photonic Tensor Cores
+Hardware-Aware Inference, Outlier-Resilient Tiling & Drift Compensation for 32×32 Photonic Tensor Cores. This is a paper about using Machine Learning to optimize the output of a 32×32 photonic tensor cores.
